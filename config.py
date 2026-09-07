@@ -1,5 +1,13 @@
 import os
 
+# Load local environment variables for development.
+# For hosting, keep using the platform's environment variables (e.g. Cloud Run / App Engine / Render).
+try:
+    from dotenv import load_dotenv
+    load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), '.env'))
+except ImportError:
+    pass
+
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 COMPANY_INFO = {
@@ -19,6 +27,7 @@ FACILITIES = {
     'Optima Care Castle Hill': '615 23rd Street, Union City, NJ 07087',
     'Optima care Harborview': '178 - 198 Ogden Ave., Jersey City, NJ 07306',
     'Acclaim Rehabilitation and Care Center (Alaris Health)': '198 Stevens Avenue, Jersey City, NJ 07305',
+    'Alaris Health West Orange': '5 Brook End Dr, West Orange, NJ 07052',
     'NJ Veterans Home (Menlo Park)': '132 Evergreen Rd, Edison, NJ 08837',
     'Complete Care Summit Ridge': '20 Summit St, West Orange, NJ 07052',
     'Complete Care at Cedar Grove': '536 Ridge Rd, Cedar Grove, NJ 07009',
