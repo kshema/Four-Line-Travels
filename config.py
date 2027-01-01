@@ -31,6 +31,7 @@ FACILITIES = {
     'NJ Veterans Home (Menlo Park)': '132 Evergreen Rd, Edison, NJ 08837',
     'Complete Care Summit Ridge': '20 Summit St, West Orange, NJ 07052',
     'Complete Care at Cedar Grove': '536 Ridge Rd, Cedar Grove, NJ 07009',
+    'Inglemoor Rehabilitation & Care center': '311 S Livingston Ave, Livingston, NJ 07039',
 }
 
 BILLING_MODES = {
